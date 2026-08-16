@@ -1,1 +1,110 @@
-안녕하세요
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>퇴근 후 집에서 즐기는 홈카페 루틴</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="deco" aria-hidden="true">
+    <span class="bean bean-1">●</span>
+    <span class="bean bean-2">●</span>
+    <span class="bean bean-3">●</span>
+    <span class="steam steam-1"></span>
+    <span class="steam steam-2"></span>
+  </div>
+
+  <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+
+  <main class="deck" id="deck">
+
+    <section class="slide is-active" data-slide="0">
+      <div class="slide-inner title-slide">
+        <p class="eyebrow">HOME CAFE ROUTINE</p>
+        <h1>퇴근 후 집에서 즐기는<br>홈카페 루틴</h1>
+        <p class="subtitle">30대 자취러를 위한 팁</p>
+        <div class="cup" aria-hidden="true">
+          <div class="cup-steam s1"></div>
+          <div class="cup-steam s2"></div>
+          <div class="cup-steam s3"></div>
+          <div class="cup-body"></div>
+          <div class="cup-handle"></div>
+        </div>
+        <p class="byline">mystory51862 · 2026.08.15</p>
+      </div>
+    </section>
+
+    <section class="slide" data-slide="1">
+      <div class="slide-inner">
+        <p class="eyebrow">INTRO</p>
+        <h2>왜 지금, 홈카페일까요?</h2>
+        <p class="lead">퇴근하고 집에 돌아오면 카페에 갈 힘은 없지만<br>커피 한 잔의 여유는 놓치고 싶지 않으신가요?</p>
+        <p class="body-text">요즘 SNS를 중심으로 <strong>'홈카페'</strong> 열풍이 빠르게 번지고 있습니다.<br>
+        오늘은 큰 돈 들이지 않고도 집을 나만의 카페로 만드는 방법을<br>짧게 소개합니다.</p>
+      </div>
+    </section>
+
+    <section class="slide" data-slide="2">
+      <div class="slide-inner">
+        <p class="eyebrow">STEP 01</p>
+        <h2>작은 장비 하나로 시작하기</h2>
+        <div class="content-grid">
+          <p class="body-text">
+            거창한 에스프레소 머신이 아니어도 괜찮습니다.<br>
+            핸드밀이나 우유 거품기 하나만 있어도<br>
+            집에서 라떼 느낌을 충분히 낼 수 있습니다.<br><br>
+            최근에는 <strong>1인 가구를 겨냥한 소형 홈카페 가전</strong>도<br>
+            많이 출시되고 있습니다.
+          </p>
+          <div class="icon-card">
+            <span class="big-icon">☕</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide" data-slide="3">
+      <div class="slide-inner">
+        <p class="eyebrow">STEP 02</p>
+        <h2>나만의 시그니처 메뉴 만들기</h2>
+        <div class="content-grid reverse">
+          <div class="icon-card">
+            <span class="big-icon">🥤</span>
+          </div>
+          <p class="body-text">
+            달고나 커피, 죠리퐁 라떼처럼<br>
+            SNS에서 유행하는 레시피를 따라 해보는 것도 재미있습니다.<br><br>
+            몇 번 만들다 보면 나만의 <strong>'시그니처 메뉴'</strong>가 생기고,<br>
+            그 자체가 하루의 작은 루틴이 됩니다.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide" data-slide="4">
+      <div class="slide-inner closing-slide">
+        <p class="eyebrow">마치며</p>
+        <h2>조명 하나, 컵 하나면<br>집이 카페가 됩니다</h2>
+        <p class="lead">거창한 준비 없이도<br>좋아하는 조명 하나, 좋아하는 컵 하나만 바꿔도<br>집이 카페가 됩니다.</p>
+        <p class="body-text">오늘 퇴근길엔 좋아하는 원두나 티백 하나 사서<br>나만의 홈카페 루틴을 시작해보세요.</p>
+        <div class="tags" id="tags">
+          <span>#30대</span><span>#루틴</span><span>#자취</span><span>#커피</span><span>#홈카페</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <nav class="controls" aria-label="슬라이드 내비게이션">
+    <button id="prevBtn" class="nav-btn" aria-label="이전 슬라이드">‹</button>
+    <div class="dots" id="dots"></div>
+    <button id="nextBtn" class="nav-btn" aria-label="다음 슬라이드">›</button>
+  </nav>
+
+  <div class="slide-counter"><span id="counterCurrent">1</span> / <span id="counterTotal">5</span></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

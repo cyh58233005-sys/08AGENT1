@@ -1,0 +1,254 @@
+- generic [ref=f10e2]:
+  - banner [ref=f10e3]:
+    - generic [ref=f10e4]:
+      - heading [level=1] [ref=f10e5]:
+        - link "mystory51862 님의 블로그" [ref=f10e6] [cursor=pointer]:
+          - /url: https://mystory51862.tistory.com/
+      - button [ref=f10e9] [cursor=pointer]
+  - main [ref=f10e13]:
+    - generic [ref=f10e15]:
+      - generic [ref=f10e17]:
+        - paragraph [ref=f10e18]: 카테고리 없음
+        - heading "퇴근 후 집에서 즐기는 홈카페 루틴, 30대 자취러를 위한 팁" [level=2] [ref=f10e19]
+        - generic [ref=f10e20]:
+          - text: mystory51862 2026. 8. 15. 16:39
+          - button "더보기" [ref=f10e22] [cursor=pointer]:
+            - img "더보기" [ref=f10e23]
+      - generic [ref=f10e27]:
+        - generic [ref=f10e28]:
+          - paragraph [ref=f10e29]: 퇴근하고 집에 돌아오면 카페에 갈 힘은 없지만 커피 한 잔의 여유는 놓치고 싶지 않으신가요? 요즘 SNS를 중심으로 '홈카페' 열풍이 빠르게 번지고 있습니다. 오늘은 큰 돈 들이지 않고도 집을 나만의 카페로 만드는 방법을 짧게 소개합니다.
+          - heading "1. 작은 장비 하나로 시작하기" [level=2] [ref=f10e30]
+          - paragraph [ref=f10e31]: 거창한 에스프레소 머신이 아니어도 괜찮습니다. 핸드밀이나 우유 거품기 하나만 있어도 집에서 라떼 느낌을 충분히 낼 수 있습니다. 최근에는 1인 가구를 겨냥한 소형 홈카페 가전도 많이 출시되고 있습니다.
+          - heading "2. 나만의 시그니처 메뉴 만들기" [level=2] [ref=f10e32]
+          - paragraph [ref=f10e33]: 달고나 커피, 죠리퐁 라떼처럼 SNS에서 유행하는 레시피를 따라 해보는 것도 재미있습니다. 몇 번 만들다 보면 나만의 '시그니처 메뉴'가 생기고, 그 자체가 하루의 작은 루틴이 됩니다.
+          - heading "마치며" [level=2] [ref=f10e34]
+          - paragraph [ref=f10e35]: 거창한 준비 없이도 조명 하나, 좋아하는 컵 하나만 바꿔도 집이 카페가 됩니다. 오늘 퇴근길엔 좋아하는 원두나 티백 하나 사서 나만의 홈카페 루틴을 시작해보세요.
+        - generic [ref=f10e37]:
+          - button "좋아요 공감" [ref=f10e39] [cursor=pointer]:
+            - generic [ref=f10e40]:
+              - generic [ref=f10e41]: 좋아요
+              - generic [ref=f10e42]: 공감
+          - button "공유하기" [ref=f10e44] [cursor=pointer]
+          - button "통계" [ref=f10e47] [cursor=pointer]
+          - button "게시글 관리" [ref=f10e50] [cursor=pointer]
+      - generic [ref=f10e52]:
+        - generic [ref=f10e53]:
+          - heading "Tag" [level=3] [ref=f10e54]
+          - generic [ref=f10e55]:
+            - link "30대" [ref=f10e56] [cursor=pointer]:
+              - /url: /tag/30%EB%8C%80
+            - text: ","
+            - link "루틴" [ref=f10e57] [cursor=pointer]:
+              - /url: /tag/%EB%A3%A8%ED%8B%B4
+            - text: ","
+            - link "자취" [ref=f10e58] [cursor=pointer]:
+              - /url: /tag/%EC%9E%90%EC%B7%A8
+            - text: ","
+            - link "커피" [ref=f10e59] [cursor=pointer]:
+              - /url: /tag/%EC%BB%A4%ED%94%BC
+            - text: ","
+            - link "홈카페" [ref=f10e60] [cursor=pointer]:
+              - /url: /tag/%ED%99%88%EC%B9%B4%ED%8E%98
+        - generic [ref=f10e61]:
+          - heading "'카테고리 없음'의 다른글" [level=3] [ref=f10e62]
+          - list [ref=f10e63]:
+            - listitem [ref=f10e64]:
+              - link [ref=f10e65] [cursor=pointer]:
+                - /url: /1
+                - text: 이전글
+                - strong [ref=f10e66]: 30대, 지금부터 시작해도 늦지 않은 현실적인 재테크 습관
+            - listitem [ref=f10e67]:
+              - text: 현재글
+              - strong [ref=f10e68]: 퇴근 후 집에서 즐기는 홈카페 루틴, 30대 자취러를 위한 팁
+              - text: ":"
+            - listitem
+        - generic [ref=f10e70]:
+          - generic [ref=f10e72]:
+            - generic [ref=f10e73]:
+              - link "mystory51862 님의 블로그" [ref=f10e74] [cursor=pointer]:
+                - /url: https://mystory51862.tistory.com
+              - link "mystory51862 님의 블로그 입니다." [ref=f10e75] [cursor=pointer]:
+                - /url: https://mystory51862.tistory.com
+            - link [ref=f10e76] [cursor=pointer]:
+              - /url: https://mystory51862.tistory.com
+          - generic [ref=f10e80]:
+            - generic [ref=f10e81]: 댓글0
+            - generic [ref=f10e86]:
+              - generic [ref=f10e88]:
+                - generic [ref=f10e89]: mystory51862
+                - generic: 댓글
+                - generic [ref=f10e90]: 내용을 입력하세요.
+              - generic [ref=f10e91]:
+                - generic [ref=f10e92] [cursor=pointer]:
+                  - checkbox "비밀글"
+                  - generic: 비밀글
+                - button "등록" [disabled] [ref=f10e94]
+    - complementary [ref=f10e95]:
+      - generic [ref=f10e97]:
+        - img "프로필사진" [ref=f10e98]
+        - paragraph [ref=f10e99]: mystory51862 님의 블로그
+        - paragraph [ref=f10e100]: mystory51862 님의 블로그 입니다.
+        - generic [ref=f10e101]:
+          - button "글쓰기" [ref=f10e102] [cursor=pointer]
+          - button "블로그 관리" [ref=f10e103] [cursor=pointer]
+      - navigation [ref=f10e105]:
+        - list [ref=f10e106]:
+          - listitem [ref=f10e107]:
+            - link "분류 전체보기 (2) N" [ref=f10e108] [cursor=pointer]:
+              - /url: /category
+              - text: 분류 전체보기
+              - generic [ref=f10e109]: (2)
+              - img "N" [ref=f10e110]
+      - generic [ref=f10e111]:
+        - heading "Tag" [level=3] [ref=f10e112]
+        - generic [ref=f10e113]:
+          - link "30대," [ref=f10e114] [cursor=pointer]:
+            - /url: /tag/30%EB%8C%80
+          - link "루틴," [ref=f10e115] [cursor=pointer]:
+            - /url: /tag/%EB%A3%A8%ED%8B%B4
+          - link "자취," [ref=f10e116] [cursor=pointer]:
+            - /url: /tag/%EC%9E%90%EC%B7%A8
+          - link "홈카페," [ref=f10e117] [cursor=pointer]:
+            - /url: /tag/%ED%99%88%EC%B9%B4%ED%8E%98
+          - link "커피," [ref=f10e118] [cursor=pointer]:
+            - /url: /tag/%EC%BB%A4%ED%94%BC
+          - link "재무관리," [ref=f10e119] [cursor=pointer]:
+            - /url: /tag/%EC%9E%AC%EB%AC%B4%EA%B4%80%EB%A6%AC
+          - link "투자," [ref=f10e120] [cursor=pointer]:
+            - /url: /tag/%ED%88%AC%EC%9E%90
+          - link "저축," [ref=f10e121] [cursor=pointer]:
+            - /url: /tag/%EC%A0%80%EC%B6%95
+          - link "재테크," [ref=f10e122] [cursor=pointer]:
+            - /url: /tag/%EC%9E%AC%ED%85%8C%ED%81%AC
+      - generic [ref=f10e123]:
+        - heading "최근글과 인기글" [level=3] [ref=f10e124]
+        - list [ref=f10e125]:
+          - listitem [ref=f10e126]:
+            - link "최근글" [ref=f10e127] [cursor=pointer]:
+              - /url: "#"
+          - listitem [ref=f10e128]:
+            - link "인기글" [ref=f10e129] [cursor=pointer]:
+              - /url: "#"
+        - list [ref=f10e130]:
+          - listitem [ref=f10e131]:
+            - link [ref=f10e132] [cursor=pointer]:
+              - /url: /2
+              - paragraph [ref=f10e133]
+              - generic [ref=f10e134]:
+                - strong [ref=f10e135]: 퇴근 후 집에서 즐기는 홈카페 루틴, 30대 자취러를 위한 팁
+                - text: 2026.08.15 16:39
+          - listitem [ref=f10e136]:
+            - link [ref=f10e137] [cursor=pointer]:
+              - /url: /1
+              - generic [ref=f10e138]:
+                - strong [ref=f10e139]: 30대, 지금부터 시작해도 늦지 않은 현실적인 재테크 습관
+                - text: 2026.08.15 16:12
+      - generic [ref=f10e140]:
+        - heading "최근댓글" [level=3] [ref=f10e141]
+        - list
+      - generic [ref=f10e142]:
+        - heading "공지사항" [level=3] [ref=f10e143]
+        - list
+      - generic [ref=f10e144]:
+        - heading "페이스북 트위터 플러그인" [level=3] [ref=f10e145]
+        - list [ref=f10e146]:
+          - listitem [ref=f10e147]:
+            - link "Facebook" [ref=f10e148] [cursor=pointer]:
+              - /url: "#"
+          - listitem [ref=f10e149]:
+            - link "Twitter" [ref=f10e150] [cursor=pointer]:
+              - /url: "#"
+      - generic [ref=f10e152]:
+        - heading "Archives" [level=3] [ref=f10e153]
+        - list [ref=f10e154]:
+          - listitem [ref=f10e155]:
+            - link "2026/08" [ref=f10e156] [cursor=pointer]:
+              - /url: /archive/202608
+      - generic [ref=f10e157]:
+        - heading "Calendar" [level=3]
+        - table [ref=f10e160]:
+          - caption [ref=f10e161]:
+            - link "〈":
+              - /url: /archive/202607
+            - link "2026. 08" [ref=f10e162] [cursor=pointer]:
+              - /url: /archive/202608
+            - link "〉":
+              - /url: /archive/202609
+          - rowgroup [ref=f10e163]:
+            - row [ref=f10e164]:
+              - columnheader "일" [ref=f10e165]
+              - columnheader "월" [ref=f10e166]
+              - columnheader "화" [ref=f10e167]
+              - columnheader "수" [ref=f10e168]
+              - columnheader "목" [ref=f10e169]
+              - columnheader "금" [ref=f10e170]
+              - columnheader "토" [ref=f10e171]
+          - rowgroup [ref=f10e172]:
+            - row [ref=f10e173]:
+              - cell [ref=f10e174]
+              - cell [ref=f10e175]
+              - cell [ref=f10e176]
+              - cell [ref=f10e177]
+              - cell [ref=f10e178]
+              - cell [ref=f10e179]
+              - cell "1" [ref=f10e180]
+            - row [ref=f10e181]:
+              - cell "2" [ref=f10e182]
+              - cell "3" [ref=f10e183]
+              - cell "4" [ref=f10e184]
+              - cell "5" [ref=f10e185]
+              - cell "6" [ref=f10e186]
+              - cell "7" [ref=f10e187]
+              - cell "8" [ref=f10e188]
+            - row [ref=f10e189]:
+              - cell "9" [ref=f10e190]
+              - cell "10" [ref=f10e191]
+              - cell "11" [ref=f10e192]
+              - cell "12" [ref=f10e193]
+              - cell "13" [ref=f10e194]
+              - cell "14" [ref=f10e195]
+              - cell [ref=f10e196]:
+                - link "15" [ref=f10e197] [cursor=pointer]:
+                  - /url: /archive/20260815
+            - row [ref=f10e198]:
+              - cell "16" [ref=f10e199]
+              - cell "17" [ref=f10e200]
+              - cell "18" [ref=f10e201]
+              - cell "19" [ref=f10e202]
+              - cell "20" [ref=f10e203]
+              - cell "21" [ref=f10e204]
+              - cell "22" [ref=f10e205]
+            - row [ref=f10e206]:
+              - cell "23" [ref=f10e207]
+              - cell "24" [ref=f10e208]
+              - cell "25" [ref=f10e209]
+              - cell "26" [ref=f10e210]
+              - cell "27" [ref=f10e211]
+              - cell "28" [ref=f10e212]
+              - cell "29" [ref=f10e213]
+            - row [ref=f10e214]:
+              - cell "30" [ref=f10e215]
+              - cell "31" [ref=f10e216]
+              - cell [ref=f10e217]
+              - cell [ref=f10e218]
+              - cell [ref=f10e219]
+              - cell [ref=f10e220]
+              - cell [ref=f10e221]
+      - generic [ref=f10e222]:
+        - heading "방문자수 Total" [level=3] [ref=f10e223]:
+          - generic [ref=f10e224]: 방문자수
+          - text: Total
+        - paragraph [ref=f10e225]: "0"
+        - list [ref=f10e226]:
+          - listitem [ref=f10e227]: "Today : 0"
+          - listitem [ref=f10e228]: "Yesterday : 0"
+      - generic [ref=f10e230]:
+        - generic: 블로그 내 검색
+        - textbox "블로그 내 검색" [ref=f10e231]:
+          - /placeholder: 검색내용을 입력하세요.
+  - contentinfo [ref=f10e232]:
+    - generic [ref=f10e233]:
+      - paragraph [ref=f10e235]: Copyright © Daum Corp. All rights reserved.
+      - generic [ref=f10e236]:
+        - button "관련사이트" [ref=f10e237] [cursor=pointer]
+        - list [ref=f10e238]

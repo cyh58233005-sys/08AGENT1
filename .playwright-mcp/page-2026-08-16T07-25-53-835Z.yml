@@ -1,0 +1,21 @@
+- generic [active] [ref=f15e1]:
+  - generic:
+    - generic: ●
+    - generic: ●
+    - generic: ●
+  - main [ref=f15e4]:
+    - generic [ref=f15e6]:
+      - paragraph [ref=f15e7]: HOME CAFE ROUTINE
+      - heading "퇴근 후 집에서 즐기는 홈카페 루틴" [level=1] [ref=f15e8]: 퇴근 후 집에서 즐기는홈카페 루틴
+      - paragraph [ref=f15e9]: 30대 자취러를 위한 팁
+      - paragraph [ref=f15e16]: mystory51862 · 2026.08.15
+  - navigation "슬라이드 내비게이션" [ref=f15e17]:
+    - button "이전 슬라이드" [disabled] [ref=f15e18]: ‹
+    - generic [ref=f15e19]:
+      - button "1번 슬라이드로 이동" [ref=f15e20] [cursor=pointer]
+      - button "2번 슬라이드로 이동" [ref=f15e21] [cursor=pointer]
+      - button "3번 슬라이드로 이동" [ref=f15e22] [cursor=pointer]
+      - button "4번 슬라이드로 이동" [ref=f15e23] [cursor=pointer]
+      - button "5번 슬라이드로 이동" [ref=f15e24] [cursor=pointer]
+    - button "다음 슬라이드" [ref=f15e25] [cursor=pointer]: ›
+  - generic [ref=f15e26]: 1 / 5
